@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Jake | Página Pessoal</title>
+
+<!-- Bootstrap CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#0f172a;
+    color:#f1f5f9;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+.navbar{
+    backdrop-filter: blur(6px);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.section{
+    padding:90px 0;
+}
+
+.card{
+    background:#1e293b;
+    border:none;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.progress{
+    height:10px;
+}
+
+.footer{
+    background:#020617;
+    padding:25px;
+    text-align:center;
+    font-size:14px;
+}
+
+.fade-in{
+    opacity:0;
+    transform:translateY(30px);
+    transition:0.8s;
+}
+
+.fade-in.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">Jake</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#sobre">Sobre</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#habilidades">Habilidades</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projetos">Projetos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contato">Contato</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container fade-in">
+
+<h1>Olá, eu sou Jake</h1>
+
+<p class="lead mt-3">
+Profissional de Propaganda e Marketing interessado em tecnologia, internet e comunicação digital.
+</p>
+
+<a href="#sobre" class="btn btn-primary mt-3">Conheça mais</a>
+
+</div>
+
+</section>
+
+<!-- SOBRE -->
+
+<section id="sobre" class="section">
+
+<div class="container fade-in">
+
+<h2 class="text-center mb-5">Sobre mim</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-8 text-center">
+
+<p>
+Sou apaixonado por marketing, comunicação e cultura digital. Gosto de entender como
+informações circulam na internet e como narrativas influenciam pessoas e consumidores.
+</p>
+
+<p>
+Também tenho interesse em tecnologia, redes e projetos criativos na web.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HABILIDADES -->
+
+<section id="habilidades" class="section bg-dark">
+
+<div class="container fade-in">
+
+<h2 class="text-center mb-5">Habilidades</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-4">
+
+<p>Marketing Digital</p>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width:90%"></div>
+</div>
+
+</div>
+
+<div class="col-md-6 mb-4">
+
+<p>Redes Sociais</p>
+<div class="progress">
+<div class="progress-bar bg-success" style="width:85%"></div>
+</div>
+
+</div>
+
+<div class="col-md-6 mb-4">
+
+<p>Copywriting</p>
+<div class="progress">
+<div class="progress-bar bg-warning" style="width:80%"></div>
+</div>
+
+</div>
+
+<div class="col-md-6 mb-4">
+
+<p>Tecnologia e Web</p>
+<div class="progress">
+<div class="progress-bar bg-info" style="width:70%"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJETOS -->
+
+<section id="projetos" class="section">
+
+<div class="container fade-in">
+
+<h2 class="text-center mb-5">Projetos</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4">
+
+<h5>Projeto 1</h5>
+
+<p>
+Descrição de um projeto ou trabalho desenvolvido.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4">
+
+<h5>Projeto 2</h5>
+
+<p>
+Outro projeto envolvendo comunicação ou tecnologia.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4">
+
+<h5>Projeto 3</h5>
+
+<p>
+Uma ideia ou trabalho que represente suas habilidades.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTATO -->
+
+<section id="contato" class="section bg-dark">
+
+<div class="container text-center fade-in">
+
+<h2 class="mb-4">Contato</h2>
+
+<p>Você pode falar comigo pelas redes:</p>
+
+<button class="btn btn-outline-light m-2" onclick="alert('Adicione seu email aqui')">Email</button>
+
+<button class="btn btn-outline-light m-2" onclick="alert('Adicione seu LinkedIn aqui')">LinkedIn</button>
+
+<button class="btn btn-outline-light m-2" onclick="alert('Adicione seu Instagram aqui')">Instagram</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<div class="footer">
+© 2026 Jake — Página pessoal
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// animação ao aparecer na tela
+
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("visible")
+        }
+    })
+})
+
+document.querySelectorAll(".fade-in").forEach(el=>{
+    observer.observe(el)
+})
+
+</script>
+
+</body>
+</html>
